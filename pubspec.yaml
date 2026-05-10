@@ -1,0 +1,32 @@
+name: docx_file_viewer
+description: A Flutter package for rendering DOCX files with native widgets. View, zoom, search, and interact with Word documents.
+version: 1.0.1
+repository: https://github.com/alihassan143/docx_file_viewer
+publish_to: "none"
+homepage: https://github.com/alihassan143/docx_file_viewer
+topics:
+  - docx
+  - word
+  - viewer
+  - document
+  - office
+screenshots:
+  - description: "Example of view"
+    path: example.gif
+environment:
+  sdk: ^3.11.0
+  flutter: ">=3.41.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  docx_creator:
+    git: "https://github.com/kumsumit/docx_creator.git"
+  url_launcher:
+    git: "https://github.com/kumsumit/url_launcher.git"
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  archive: ^4.0.9
+  xml: ^7.0.1
